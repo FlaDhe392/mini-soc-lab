@@ -1,0 +1,18 @@
+metadata:
+  title: SOC Lab - SSH Authentication Failure
+  author: Mini SOC Lab
+  description: Detects failed SSH authentication events classified by Wazuh system-auth.
+id: cff1a6d9-84d0-4512-9f4d-67f60eb2a197
+status: test
+level: low
+enabled: true
+logsource:
+  category: system-activity
+  product: mini-soc-auth
+detection:
+  selection:
+    event.action: authentication-failure
+    wazuh.integration.name: system-auth
+  condition: selection
+falsepositives:
+  - A user mistypes login credentials.

@@ -1,0 +1,8 @@
+# Keep shell scripts executable-friendly when cloned from Windows to Linux.
+*.sh text eol=lf
+
+# Normalize text files while keeping fixtures readable across platforms.
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.log text eol=lf

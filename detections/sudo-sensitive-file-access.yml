@@ -1,0 +1,18 @@
+metadata:
+  title: SOC Lab - Sudo Sensitive File Access
+  author: Mini SOC Lab
+  description: Detects sudo use to read the protected Linux shadow password file.
+id: 96e5c4db-8295-4de6-86f5-e6b318c7fd48
+status: test
+level: medium
+enabled: true
+logsource:
+  category: system-activity
+  product: mini-soc-auth
+detection:
+  selection:
+    event.action: sudo
+    process.command_line: /usr/bin/cat /etc/shadow
+  condition: selection
+falsepositives:
+  - An authorized administrator intentionally inspects the shadow file.

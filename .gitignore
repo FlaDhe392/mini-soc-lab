@@ -1,0 +1,43 @@
+# Local runtime, generated credentials, certificates, and container data
+.lab-runtime/
+.env
+.env.*
+*.env
+!.env.example
+credentials/
+.credentials/
+secrets/
+.secrets/
+agent-token*
+wazuh-token*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Virtual machines, disks, installers, and snapshots
+*.vdi
+*.vbox
+*.vbox-prev
+*.sav
+*.vmdk
+*.vhd
+*.vhdx
+*.qcow2
+*.ova
+*.ovf
+*.iso
+
+# Captures and unreviewed local evidence
+*.pcap
+*.pcapng
+/evidence/private/
+/evidence/unreviewed/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*~
